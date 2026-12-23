@@ -1,9 +1,8 @@
-## Hi there 👋
-
-<!--
-**jungmee0807-droid/jungmee0807-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+# 안녕하세요, 마정미입니다 👋
+- 🧬 한국외대 바이오메디컬공학 · 국가리더전공(법·정책) 이중전공
+- 🔬 AIM Lab 학부연구생 — 유방 MRI 영상 분석 (부피·FGT 측정) 중
+- 🎯 관심: 의료영상 AI, 의료기기 규제(RA), 센서, 의료영상 기기, 공공
+- 🛠️ Python · C · SQL (공부 중)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
